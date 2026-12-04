@@ -1,0 +1,174 @@
+
+.about {
+  position: relative;
+  padding: 140px 0 100px;
+  background-color: var(--bg-light);
+  color: var(--text-primary);
+}
+
+.about__container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* CABEÇALHO */
+
+.about__header {
+  max-width: 850px;
+  margin-bottom: 90px;
+}
+
+.about__eyebrow {
+  display: inline-block;
+  margin-bottom: 32px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--text-secondary);
+}
+
+.about__title {
+  max-width: 800px;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.065em;
+}
+
+.about__title span {
+  display: block;
+  color: #777777;
+}
+
+/* CONTEÚDO */
+
+.about__content {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+  align-items: start;
+}
+
+.about__intro {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+}
+
+.about__line {
+  display: block;
+  flex-shrink: 0;
+  width: 2px;
+  height: 90px;
+  background-color: var(--color-black);
+}
+
+/* TEXTO DE INTRODUÇÃO */
+
+.about__intro p {
+  max-width: 390px;
+  font-family: var(--font-body);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: normal;
+  color: #555555;
+}
+
+/* PARÁGRAFOS */
+
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about__text p {
+  max-width: 570px;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #555555;
+}
+
+/* RODAPÉ */
+
+.about__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-top: 110px;
+  padding-top: 24px;
+  border-top: 1px solid #E8E8E8;
+}
+
+.about__footer span {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  color: #666666;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+  .about {
+    padding: 110px 0 80px;
+  }
+
+  .about__header {
+    margin-bottom: 65px;
+  }
+
+  .about__content {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .about__intro p {
+    max-width: 600px;
+  }
+
+  .about__footer {
+    margin-top: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about {
+    padding: 90px 0 65px;
+  }
+
+  .about__header {
+    margin-bottom: 50px;
+  }
+
+  .about__eyebrow {
+    margin-bottom: 24px;
+  }
+
+  .about__title {
+    font-size: clamp(38px, 10vw, 52px);
+  }
+
+  .about__content {
+    gap: 40px;
+  }
+
+  .about__intro {
+    gap: 16px;
+  }
+
+  .about__intro p,
+  .about__text p {
+    font-size: 16px;
+  }
+
+  .about__footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 65px;
+  }
+}

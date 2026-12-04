@@ -1,0 +1,142 @@
+
+:root {
+  /* TIPOGRAFIA */
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* CORES */
+  --color-white: #FFFFFF;
+  --color-black: #111111;
+  --color-graphite: #292929;
+  --color-gray: #666666;
+  --color-off-white: #F5F5F2;
+
+  /* FUNDOS */
+  --bg-light: #FFFFFF;
+  --bg-soft: #F5F5F2;
+  --bg-dark: #111111;
+
+  /* TEXTOS */
+  --text-primary: #111111;
+  --text-secondary: #666666;
+  --text-light: #FFFFFF;
+
+  /* TIPOGRAFIA GLOBAL */
+  --font-size-base: 17px;
+  --font-size-small: 12px;
+  --font-size-description: 18px;
+
+  /* LAYOUT */
+  --container-width: 1200px;
+  --page-padding: 40px;
+
+  /* ANIMAÇÕES */
+  --transition-default: 0.3s ease;
+}
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* DOCUMENTO */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  background-color: var(--bg-light);
+  color: var(--text-primary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ELEMENTOS */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.8;
+}
+
+/* ESTRUTURA */
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.container {
+  width: min(
+    100% - (var(--page-padding) * 2),
+    var(--container-width)
+  );
+  margin-inline: auto;
+}
+
+section {
+  position: relative;
+  width: 100%;
+}
+
+/* SELEÇÃO DE TEXTO */
+
+::selection {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+  :root {
+    --page-padding: 24px;
+    --font-size-base: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --page-padding: 20px;
+  }
+}

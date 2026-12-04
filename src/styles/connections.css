@@ -1,0 +1,330 @@
+/* =========================================
+   CONNECTIONS — SEÇÃO 07
+========================================= */
+
+.connections {
+  position: relative;
+  overflow: hidden;
+  padding: 140px 0 35px;
+  background-color: #101112;
+  color: #f4f4f2;
+}
+
+.connections__container {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.connections__eyebrow {
+  display: block;
+  margin-bottom: 28px;
+  color: #858585;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+}
+
+.connections__overline {
+  display: block;
+  margin-bottom: 25px;
+  color: #999999;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+}
+
+.connections__title {
+  margin: 0;
+  color: #f4f4f2;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(48px, 7vw, 86px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.06em;
+}
+
+.connections__title span {
+  display: block;
+  color: #85898a;
+}
+
+.connections__description {
+  max-width: 510px;
+  margin-top: 30px;
+  color: #aaaead;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SETAS (compartilhado: e-mail e cards)
+========================================= */
+
+.connections__arrow,
+.connections__social-arrow {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  color: #a8aaaa;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.connections__email:hover .connections__arrow,
+.connections__social:hover .connections__social-arrow {
+  color: #f4f4f2;
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   E-MAIL
+   Caixa fechada, mesma largura da grade
+   de cards logo abaixo (850px).
+========================================= */
+
+.connections__email {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 850px;
+  margin-top: 65px;
+  padding: 24px 25px;
+  border: 1px solid #353738;
+  color: #f4f4f2;
+  text-decoration: none;
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.connections__email:hover {
+  border-color: #777b7c;
+  background-color: #191b1c;
+}
+
+.connections__email-label {
+  color: #999999;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.connections__email-address {
+  min-width: 0;
+  margin-left: auto;
+  font-family: 'Manrope', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   REDES PROFISSIONAIS
+========================================= */
+
+.connections__socials {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 850px;
+  margin-top: 20px;
+}
+
+.connections__social {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 150px;
+  padding: 25px;
+  border: 1px solid #353738;
+  color: #f4f4f2;
+  text-decoration: none;
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.connections__social:hover {
+  border-color: #777b7c;
+  background-color: #191b1c;
+}
+
+.connections__social-label {
+  padding-right: 34px;
+  color: #f0f0ed;
+  font-family: 'Manrope', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 0.04em;
+}
+
+.connections__social-description {
+  margin-top: auto;
+  color: #929696;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.connections__social-arrow {
+  position: absolute;
+  top: 26px;
+  right: 25px;
+  color: #929696;
+}
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.connections__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 140px;
+  padding-top: 25px;
+  border-top: 1px solid #383a3b;
+}
+
+.connections__brand {
+  color: #f4f4f2;
+  font-family: 'Manrope', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.08em;
+  text-decoration: none;
+}
+
+.connections__copyright {
+  color: #777b7c;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+}
+
+.connections__back-top {
+  color: #a2a5a5;
+  font-family: 'Inter', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.connections__back-top:hover {
+  color: #ffffff;
+}
+
+/* =========================================
+   ACESSIBILIDADE
+========================================= */
+
+.connections__email:focus-visible,
+.connections__social:focus-visible,
+.connections__brand:focus-visible,
+.connections__back-top:focus-visible {
+  outline: 1px solid #f4f4f2;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .connections__email,
+  .connections__social,
+  .connections__arrow,
+  .connections__social-arrow,
+  .connections__back-top {
+    transition: none;
+  }
+
+  .connections__email:hover .connections__arrow,
+  .connections__social:hover .connections__social-arrow {
+    transform: none;
+  }
+
+}
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .connections {
+    padding: 110px 0 30px;
+  }
+
+  .connections__footer {
+    margin-top: 100px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .connections {
+    padding: 90px 0 25px;
+  }
+
+  .connections__title {
+    font-size: clamp(42px, 10vw, 58px);
+  }
+
+  .connections__description {
+    font-size: 14px;
+  }
+
+  .connections__email {
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    margin-top: 45px;
+    padding: 20px;
+  }
+
+  .connections__email-label {
+    width: 100%;
+  }
+
+  .connections__email-address {
+    flex: 1;
+    margin-left: 0;
+    font-size: 15px;
+  }
+
+  .connections__socials {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .connections__social {
+    min-height: 125px;
+    padding: 22px;
+  }
+
+  .connections__social-arrow {
+    top: 23px;
+    right: 22px;
+  }
+
+  .connections__footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 80px;
+  }
+
+}
